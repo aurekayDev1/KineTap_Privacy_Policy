@@ -1,134 +1,114 @@
-# Privacy Policy for KineTap
+KINETAP PRIVACY POLICY
 
-**Last updated: 15 June 2026**
+Last updated: 28 December 2026
 
-This Privacy Policy explains how the **KineTap** mobile game ("KineTap", "the app",
-"we", "us", or "our"), published by **Aurekay**, handles information. By downloading
-or using KineTap, you agree to the practices described below.
+This policy explains how the mobile game KineTap ("KineTap", "the game") handles information. KineTap is published by Aurekay ("Aurekay", "we", "us").
 
-## Summary
 
-- KineTap has **no account or login** and does **not** ask you for personal
-  information such as your name, email, or phone number.
-- Your **game progress and settings are stored only on your device** and are not
-  sent to us. We do not operate our own servers.
-- KineTap shows ads through **Google AdMob**, which may collect device and usage
-  data to serve those ads, as described below.
+THE SHORT VERSION
 
-## Information We Collect
+- KineTap has no accounts and no sign-up. We don't ask for your name, email address or phone number.
+- Your progress and settings are kept on your device. We don't run any servers and we don't receive them.
+- KineTap shows optional reward ads through Google AdMob. Google collects some device and usage information to do that.
+- We don't sell your personal information.
 
-### 1. Information you provide
-**None.** KineTap has no sign-up, login, profile, or contact form, and does not ask
-you for personally identifying information.
 
-### 2. Information stored on your device
-The following is saved **locally on your device** (in the app's own storage) and is
-**not transmitted to us**:
+1. INFORMATION YOU GIVE US
 
-- **Game progress** — levels and stages unlocked, score, rank/XP, daily streaks,
-  cosmetics, shards, and power-up inventory.
-- **Preferences** — sound volume and haptics (vibration) on/off.
+None. There are no sign-up forms, profiles you fill in, chat or contact forms in the game.
 
-This data stays on your device and is **deleted when you uninstall KineTap or clear
-the app's storage**.
+If you contact us, we receive whatever you choose to send, such as your email address and your message. We use it only to reply to you and to deal with your request.
 
-### 3. Information collected automatically by our advertising partner
-KineTap displays ads using **Google AdMob**. To serve and measure ads, Google and
-its partners may collect and process:
 
-- a device advertising identifier (e.g., the Android Advertising ID);
-- device information (such as model, operating-system version, and language);
-- IP address and the approximate (non-precise) region derived from it;
-- ad interactions (such as impressions and clicks).
+2. INFORMATION KEPT ON YOUR DEVICE
 
-This data is used to deliver ads, limit how often you see them, measure ad
-performance, and — **only where you have given consent** — to personalize ads.
+The game saves the following in its own storage on your device:
 
-## Advertising
+- Progress: stages cleared, medals, scores, rank, daily streak, missions and play statistics
+- Collection: shards, skins, trails and power-ups
+- Settings: sound volume and vibration
 
-KineTap uses **Google AdMob** to show rewarded and interstitial ads. Advertising is
-how the game is funded. Rewarded ads in KineTap are always optional and grant
-in-game benefits only (such as power-ups or extra attempts) — they never grant or
-require payment.
+This information is not sent to us.
 
-How Google uses data from apps that use its services is described here:
+If you have Android's backup feature turned on, Android may include the game's saved data in the backup kept in your own Google account. That backup is run by Google and controlled from your device's settings. We can't see it.
 
-- Google's "How Google uses information from sites or apps that use our services":
-  <https://policies.google.com/technologies/partner-sites>
-- Google Privacy Policy: <https://policies.google.com/privacy>
 
-You can reset or limit your advertising identifier at any time in your device
-settings (on Android: **Settings → Privacy → Ads**).
+3. INFORMATION COLLECTED THROUGH ADS
 
-### Consent (EEA, UK, and Switzerland)
+KineTap uses the Google Mobile Ads SDK (Google AdMob) to show ads. The SDK may collect and share the following with Google and its advertising partners:
 
-Where required by law, KineTap uses **Google's User Messaging Platform (UMP)** to ask
-for your consent before personalized ads are shown. You can review or change your
-choice at any time from inside the app at **Settings → Ad Privacy Settings**.
+- Your IP address, which can be used to estimate your general location
+- Device identifiers, such as the Android advertising ID
+- Information about how you interact with the game and its ads, such as app launches, taps and video views
+- Information about the device and app performance, such as device model, operating system version, launch time and crashes or hangs related to the ads
 
-## How Information Is Used
+This is used to deliver and measure ads, limit how often you see the same ad, prevent fraud and, where the law and your choices allow it, to personalise ads.
 
-Information is used only to:
+The game does not ask for your precise location, contacts, photos, microphone or camera.
 
-- run the game and remember your progress and preferences on your device; and
-- display and measure advertising through Google AdMob.
+How Google uses this information:
+https://policies.google.com/technologies/partner-sites
 
-**We do not sell your personal information.**
+Google's privacy policy:
+https://policies.google.com/privacy
 
-## Data Sharing
 
-We do not operate our own servers and do not share your information with anyone,
-except as needed to display ads through Google AdMob (see **Advertising** above).
-Google processes ad-related data as an independent controller under its own privacy
-policy.
+4. YOUR AD CHOICES
 
-## Data Retention
+- Reward ads only play when you choose to watch one.
+- On Android you can reset or delete your advertising ID in your device's settings, usually under Privacy, then Ads.
+- In places where the law requires consent, such as the European Economic Area, the United Kingdom and Switzerland, the game uses Google's User Messaging Platform to ask for your choice. If this applies to you, you can change that choice in the game at any time under Settings, Ad Privacy Settings.
+- If your choice means that no ads can be shown at all, the Levels mode may be limited to its first stage until you change it. Endless, Daily and Practice stay available.
 
-- **On-device data** (progress and settings) remains until you uninstall KineTap or
-  clear the app's data/storage.
-- **Ad-related data** is retained by Google in accordance with Google's policies.
 
-## Children's Privacy
+5. WHY INFORMATION IS USED
 
-KineTap is **not directed to children under the age of 13** (or the equivalent
-minimum age in your country), and we do not knowingly collect personal information
-from children. If you believe a child has provided personal information through the
-app, please contact us using the details below and we will work with our advertising
-partner to address it.
+- To run the game and remember your progress (this happens on your device)
+- To show, measure and protect ads, which pay for the game
+- To answer you if you contact us
 
-> _Developer note: ensure this section matches your Google Play "Target audience and
-> content" declaration. If you target children, you must configure families-compliant
-> ad settings in AdMob and Google Play._
+Where the law requires a legal basis, we rely on your consent for ad storage and personalised ads, and on our legitimate interest in replying to messages and keeping the game working.
 
-## Your Rights
 
-Depending on where you live (for example, the EEA/UK under the GDPR, or California
-under the CCPA/CPRA), you may have rights to access, correct, or delete personal
-data, and to object to or restrict certain processing. Because KineTap stores your
-game data only on your device and keeps no user accounts on our servers:
+6. WHO INFORMATION IS SHARED WITH
 
-- You can **delete all app-stored data** by uninstalling KineTap or clearing its
-  storage.
-- You can **manage ad personalization** via your device's advertising settings and
-  the in-app **Settings → Ad Privacy Settings**.
-- For data processed by Google for advertising, please refer to Google's Privacy
-  Policy linked above.
+Ad information is shared with Google and its advertising partners as described in section 3. Google handles it under its own privacy policy and may process it in countries other than yours. We don't share information with anyone else unless the law requires it.
 
-## Security
 
-On-device data is protected by your device's operating system and standard app
-sandboxing. No method of electronic storage is 100% secure, but KineTap is designed
-to keep your data on your device and to minimize what is collected.
+7. HOW LONG INFORMATION IS KEPT
 
-## Changes to This Policy
+- Saved game data stays on your device until you clear the game's storage or uninstall it. A copy in your Android backup is kept according to your Google account settings.
+- Ad information is kept by Google according to its own policies.
+- Messages you send us are kept only for as long as we need them to help you or to meet a legal duty.
 
-We may update this Privacy Policy from time to time. Any changes will be posted on
-this page with an updated "Last updated" date. Your continued use of KineTap after
-changes take effect constitutes acceptance of the revised policy.
 
-## Contact
+8. DELETING YOUR DATA
 
-If you have any questions about this Privacy Policy, please contact:
+To delete your game data, clear KineTap's storage in your device settings or uninstall the game. If Android backup is on, you can remove the backup in your Google account settings. We hold no copy, so there is nothing for us to delete on our side.
 
-- **Developer: Aurekay
-- **Email: info@aurekay.co.za
+To ask us to delete messages you have sent us, contact us using the details below.
+
+
+9. YOUR RIGHTS
+
+Depending on where you live, you may have the right to see, correct, delete or receive a copy of your personal information, to object to or limit how it is used, to withdraw consent, and to complain to your data protection authority. Contact us if you want to use any of these rights. For information held by Google, please use the tools in Google's privacy policy.
+
+
+10. CHILDREN
+
+KineTap is not directed at children under 13, or under the minimum age that applies in your country. We don't knowingly collect personal information from children. If you believe a child has given us personal information, please contact us and we will delete it.
+
+
+11. SECURITY
+
+Your saved game sits in the game's private storage and is protected by your device's own security. No method of storage is completely secure, but we keep the risk low by not collecting your game data in the first place.
+
+
+12. CHANGES TO THIS POLICY
+
+We may update this policy when the game or the law changes. The date at the top shows the latest version. If a change is significant, we will point it out in the game or in its store listing.
+
+
+13. CONTACT
+
+KineTap is published by Aurekay. For any question or request about privacy, please use the developer contact details shown on KineTap's store listing.
